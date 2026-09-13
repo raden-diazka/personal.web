@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Customization Checklist — Portfolio TJKT</title>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      line-height: 1.6;
+      padding: 40px 20px;
+      max-width: 800px;
+      margin: 0 auto;
+      background: #f8fafc;
+      color: #334155;
+    }
+    h1 { color: #0ea5e9; margin-bottom: 10px; }
+    h2 { color: #0f172a; margin: 30px 0 15px; padding-bottom: 8px; border-bottom: 2px solid #e2e8f0; }
+    h3 { color: #475569; margin: 20px 0 10px; }
+    ul { margin-left: 20px; margin-bottom: 15px; }
+    li { margin: 8px 0; }
+    code {
+      background: #e2e8f0;
+      padding: 2px 6px;
+      border-radius: 3px;
+      font-family: "JetBrains Mono", monospace;
+      font-size: 0.9em;
+      color: #0ea5e9;
+    }
+    .checkbox { margin-right: 8px; }
+    .priority {
+      display: inline-block;
+      padding: 2px 8px;
+      border-radius: 4px;
+      font-size: 0.75rem;
+      font-weight: 600;
+      margin-left: 8px;
+    }
+    .high { background: #fee2e2; color: #991b1b; }
+    .medium { background: #fef3c7; color: #92400e; }
+    .low { background: #dbeafe; color: #1e40af; }
+    .section {
+      background: white;
+      padding: 25px;
+      margin-bottom: 20px;
+      border-radius: 8px;
+      box-shadow: 0 1px 3px rgba(0,0,0,0.1);
+    }
+    strong { color: #0f172a; }
+  </style>
+</head>
+<body>
+  <h1>✅ Checklist Kustomisasi Portfolio</h1>
+  <p style="margin-bottom: 30px; color: #64748b;">Gunakan checklist ini untuk memastikan semua informasi sudah disesuaikan dengan data pribadi Anda.</p>
+
+  <div class="section">
+    <h2>🔴 Priority 1: WAJIB (Sebelum Deploy)</h2>
+
+    <h3><input type="checkbox" class="checkbox"> 1. Informasi Pribadi di index.html</h3>
+    <ul>
+      <li><strong>Baris 7-9</strong>: Ganti meta description dan keywords dengan info Anda</li>
+      <li><strong>Baris 10</strong>: Ganti <code>Your Name</code> dengan nama Anda</li>
+      <li><strong>Baris 13</strong>: Ganti meta og:title dengan nama Anda</li>
+      <li><strong>Baris 16</strong>: Ganti <code>yourusername.github.io</code> dengan URL Anda</li>
+      <li><strong>Baris 18</strong>: Ganti title tag dengan nama Anda</li>
+    </ul>
+
+    <h3><input type="checkbox" class="checkbox"> 2. Navbar Logo</h3>
+    <ul>
+      <li><strong>Baris 34</strong>: Ganti <code>YN</code> dengan inisial Anda (misal: <code>JD</code> untuk John Doe)</li>
+    </ul>
+
+    <h3><input type="checkbox" class="checkbox"> 3. Hero Section</h3>
+    <ul>
+      <li><strong>Baris 65</strong>: Ganti <code>Your Name</code> dengan nama lengkap Anda</li>
+      <li><strong>Baris 72-73</strong>: Sesuaikan deskripsi background (tahun lulus, jurusan, minat)</li>
+      <li><strong>Baris 80-86</strong>: Ganti semua link social media (<code>yourusername</code> → username Anda yang sebenarnya)</li>
+    </ul>
+
+    <h3><input type="checkbox" class="checkbox"> 4. Social Media Links</h3>
+    <ul>
+      <li><strong>GitHub</strong>: Ganti <code>https://github.com/yourusername</code></li>
+      <li><strong>LinkedIn</strong>: Ganti <code>https://linkedin.com/in/yourusername</code></li>
+      <li><strong>Blog</strong>: Ganti <code>https://yourblog.blogspot.com</code></li>
+    </ul>
+
+    <h3><input type="checkbox" class="checkbox"> 5. Contact Info (Section Contact)</h3>
+    <ul>
+      <li><strong>Baris 411</strong>: Ganti <code>your.email@example.com</code> dengan email Anda</li>
+      <li><strong>Baris 420</strong>: Sesuaikan lokasi Anda</li>
+      <li><strong>Baris 427</strong>: Ganti link GitHub dengan URL Anda</li>
+      <li><strong>Baris 434</strong>: Ganti link LinkedIn dengan URL Anda</li>
+    </ul>
+  </div>
+
+  <div class="section">
+    <h2>🟡 Priority 2: PENTING (Sebelum Share)</h2>
+
+    <h3><input type="checkbox" class="checkbox"> 6. About Section</h3>
+    <ul>
+      <li><strong>Baris 115-127</strong>: Tulis bio Anda sendiri (pengalaman, passion, goals)</li>
+      <li><strong>Baris 129-138</strong>: Sesuaikan skill list dengan keahlian Anda</li>
+      <li><strong>Baris 144-163</strong>: Update statistik (jumlah sertifikat, project, dll)</li>
+    </ul>
+
+    <h3><input type="checkbox" class="checkbox"> 7. Portfolio Projects</h3>
+    <ul>
+      <li>Ganti <strong>semua project cards</strong> (baris 219-327) dengan project Anda:
+        <ul style="margin-top: 8px;">
+          <li>Title project</li>
+          <li>Deskripsi singkat</li>
+          <li>Link GitHub/Blog yang benar</li>
+          <li>Tech stack yang digunakan</li>
+          <li>Kategori (<code>data-category</code>: github/blog/network)</li>
+        </ul>
+      </li>
+    </ul>
+
+    <h3><input type="checkbox" class="checkbox"> 8. Certificates</h3>
+    <ul>
+      <li>Ganti <strong>semua cert cards</strong> (baris 340-408) dengan sertifikat Anda:
+        <ul style="margin-top: 8px;">
+          <li>Tahun perolehan</li>
+          <li>Nama sertifikat</li>
+          <li>Issuer/Penerbit</li>
+          <li>Deskripsi singkat</li>
+          <li>Link ke credential (jika ada)</li>
+        </ul>
+      </li>
+    </ul>
+
+    <h3><input type="checkbox" class="checkbox"> 9. Contact Form Setup</h3>
+    <ul>
+      <li><strong>Baris 376</strong>: Daftar di <a href="https://formspree.io" target="_blank">formspree.io</a></li>
+      <li>Buat form baru → copy Form ID</li>
+      <li>Ganti <code>YOUR_FORM_ID</code> dengan Form ID Anda</li>
+    </ul>
+  </div>
+
+  <div class="section">
+    <h2>🟢 Priority 3: OPSIONAL (Polish)</h2>
+
+    <h3><input type="checkbox" class="checkbox"> 10. Foto Profil</h3>
+    <ul>
+      <li>Siapkan foto (minimal 300×300px, format JPG/WebP)</li>
+      <li>Simpan ke <code>assets/img/profile.jpg</code></li>
+      <li><strong>Baris 91-93</strong>: Ganti placeholder dengan:
+        <pre style="background: #f1f5f9; padding: 12px; border-radius: 4px; margin-top: 8px; overflow-x: auto;"><code>&lt;img src="assets/img/profile.jpg" alt="Foto [Nama Anda]"
+     style="width:100%; height:100%; border-radius:50%; object-fit:cover;"&gt;</code></pre>
+      </li>
+    </ul>
+
+    <h3><input type="checkbox" class="checkbox"> 11. Favicon</h3>
+    <ul>
+      <li>Buat favicon di <a href="https://favicon.io" target="_blank">favicon.io</a></li>
+      <li>Download dan extract ke root folder</li>
+      <li>Tambahkan di <code>&lt;head&gt;</code> (setelah baris 23):
+        <pre style="background: #f1f5f9; padding: 12px; border-radius: 4px; margin-top: 8px; overflow-x: auto;"><code>&lt;link rel="icon" type="image/png" sizes="32x32" href="favicon-32x32.png"&gt;
+&lt;link rel="icon" type="image/png" sizes="16x16" href="favicon-16x16.png"&gt;
+&lt;link rel="apple-touch-icon" sizes="180x180" href="apple-touch-icon.png"&gt;</code></pre>
+      </li>
+    </ul>
+
+    <h3><input type="checkbox" class="checkbox"> 12. Typing Animation Strings</h3>
+    <ul>
+      <li><strong>js/app.js baris 94-100</strong>: Sesuaikan job titles dengan keahlian Anda</li>
+    </ul>
+
+    <h3><input type="checkbox" class="checkbox"> 13. Footer</h3>
+    <ul>
+      <li><strong>Baris 447</strong>: Ganti <code>Your Name</code> dengan nama Anda</li>
+      <li><strong>Baris 449</strong>: Update tahun jika perlu</li>
+    </ul>
+
+    <h3><input type="checkbox" class="checkbox"> 14. SEO Enhancement</h3>
+    <ul>
+      <li>Tambah robots.txt di root:
+        <pre style="background: #f1f5f9; padding: 12px; border-radius: 4px; margin-top: 8px;"><code>User-agent: *
+Allow: /
+Sitemap: https://yourusername.github.io/sitemap.xml</code></pre>
+      </li>
+      <li>Opsional: Tambah Google Analytics/Search Console</li>
+    </ul>
+  </div>
+
+  <div class="section">
+    <h2>🚀 Pre-Deploy Checklist</h2>
+    <ul>
+      <li><input type="checkbox" class="checkbox"> Semua link sudah ditest (tidak ada link ke "yourusername")</li>
+      <li><input type="checkbox" class="checkbox"> Form kontak sudah setup dan ditest</li>
+      <li><input type="checkbox" class="checkbox"> Foto profil sudah ditambahkan (atau placeholder OK untuk sementara)</li>
+      <li><input type="checkbox" class="checkbox"> Bio dan deskripsi sudah personal (tidak ada "Your Name")</li>
+      <li><input type="checkbox" class="checkbox"> Social media links valid</li>
+      <li><input type="checkbox" class="checkbox"> Dark/light toggle berfungsi</li>
+      <li><input type="checkbox" class="checkbox"> Test responsiveness di mobile (gunakan browser DevTools)</li>
+      <li><input type="checkbox" class="checkbox"> Typo check di semua text content</li>
+    </ul>
+  </div>
+
+  <div class="section">
+    <h2>📝 Post-Deploy Tasks</h2>
+    <ul>
+      <li><input type="checkbox" class="checkbox"> Test website di device berbeda (mobile, tablet, desktop)</li>
+      <li><input type="checkbox" class="checkbox"> Test di browser berbeda (Chrome, Firefox, Safari)</li>
+      <li><input type="checkbox" class="checkbox"> Submit ke Google Search Console</li>
+      <li><input type="checkbox" class="checkbox"> Share link ke LinkedIn/social media</li>
+      <li><input type="checkbox" class="checkbox"> Update resume dengan link portfolio</li>
+      <li><input type="checkbox" class="checkbox"> Compress images jika page load lambat (gunakan tinypng.com)</li>
+    </ul>
+  </div>
+
+  <div style="background: #dbeafe; padding: 20px; border-radius: 8px; margin-top: 30px; border-left: 4px solid #0ea5e9;">
+    <strong style="color: #0c4a6e;">💡 Tips:</strong>
+    <ul style="margin-top: 10px; color: #1e40af;">
+      <li>Gunakan Find & Replace (Ctrl+F) di editor untuk ganti semua "Your Name" sekaligus</li>
+      <li>Test form kontak dengan mengirim test email ke diri sendiri</li>
+      <li>Simpan versi local sebelum deploy (backup)</li>
+      <li>Update portfolio secara berkala dengan project & sertifikat baru</li>
+    </ul>
+  </div>
+
+  <p style="text-align: center; margin-top: 40px; color: #64748b; font-size: 0.9rem;">
+    Checklist ini memastikan portfolio Anda siap tayang dengan informasi yang akurat dan profesional. 🎉
+  </p>
+</body>
+</html>
